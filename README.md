@@ -4,6 +4,7 @@
 
 - 논문: 「단말 기반 연속 갱신을 위한 영상 콘텐츠 시각 선호 프로필」, 2026 한국방송·미디어공학회 추계학술대회
 - 저작자: 홍서현, 황찬빈, 강정완 (성균관대학교)
+- 본 연구는 성균관대학교 인공지능대학원 창의자율연구(S.E.L.F) 과제로 수행되었다.
 
 ## 구성
 
@@ -70,3 +71,9 @@ python scripts/06_figures.py
 | 갱신 단위 | 하루 (같은 날 선호작 평균으로 1회 갱신) |
 | 후보 | 예측일 이전에 평가된 적 있는 영화 − 사용자가 이미 평가한 영화 |
 | 지표 | 사용자별 평균 Recall@10, NDCG@10 |
+
+## Acknowledgement
+
+본 연구는 성균관대학교 인공지능대학원 창의자율연구(S.E.L.F) 과제로 수행되었다.
+
+This work was supported by Institute of Information & communications Technology Planning & Evaluation(IITP) grant funded by the Korea government(MSIT) (RS-2019-II190421, Artificial Intelligence Graduate School Program(Sungkyunkwan University)).
